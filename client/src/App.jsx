@@ -82,7 +82,7 @@ export default function App() {
   const [selectedCountry, setSelectedCountry] = useState('');
   const [selectedSupplier, setSelectedSupplier] = useState(null);
   const [language, setLanguage] = useState('en');
-  const [currency, setCurrency] = useState('USD');
+  const [currency, setCurrency] = useState('INR');
   const activeCopy = UI_TRANSLATIONS[language] || UI_TRANSLATIONS.en;
 
   const [wishlist, setWishlist] = useState(() => readStored('neon_wishlist'));

@@ -76,6 +76,14 @@ export default function Navbar({
               >
                 <span className="text-[10px] opacity-90">Deliver to:</span>
                 <span className="flex items-center gap-1 font-bold">
+                  {deliverTo === 'IN' && (
+                    <span
+                      aria-label="India"
+                      className="flex h-3 w-4 shrink-0 overflow-hidden rounded-[1px] border border-white/40"
+                    >
+                      <span className="h-full w-full bg-[linear-gradient(to_bottom,#ff9933_0%,#ff9933_33.333%,#ffffff_33.333%,#ffffff_66.666%,#138808_66.666%,#138808_100%)]" />
+                    </span>
+                  )}
                   {deliverTo} <ChevronDown size={13} />
                 </span>
               </button>

@@ -13,7 +13,7 @@ const tabs = ['Products', 'Manufacturers', 'Worldwide'];
 
 const PLACEHOLDERS = {
   'AI Mode': 'Describe product, material, HS code, or origin (e.g. solar panel Vietnam)...',
-  Products: 'Search products, categories, HS codes, or countries...',
+  Products: 'Shipping',
   Manufacturers: 'Search suppliers, capabilities (e.g. OEM), or countries...',
   Worldwide: 'Search origin countries, target markets, or trade corridors...',
 };
@@ -126,20 +126,18 @@ export default function Hero({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={PLACEHOLDERS[activeTab] || PLACEHOLDERS.Products}
             aria-label="Search products"
-            className="w-full font-medium outline-none"
+            className="w-full font-medium outline-none placeholder:text-[#14143c]"
           />
-          {(query || fileInfo) && (
-            <button
-              type="button"
-              aria-label="Clear search"
-              onClick={() => {
-                setQuery('');
-                setFileInfo(null);
-              }}
-            >
-              <X size={20} className="text-gray-400 hover:text-gray-600" />
-            </button>
-          )}
+          <button
+            type="button"
+            aria-label="Clear search"
+            onClick={() => {
+              setQuery('');
+              setFileInfo(null);
+            }}
+          >
+            <X size={20} className="text-gray-400 hover:text-gray-600" />
+          </button>
         </div>
 
         {/* AI Mode helper bar & starter prompts */}
